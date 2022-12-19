@@ -5,7 +5,7 @@ The metronome gives feedback through a set of LED in the order Red-Yellow-Green-
 
 * within measurement interval around metronome tick (plus or minus) = green
 * between measurement interval and 2 x measurement interval = yellow
-* > 2 x measurement interval = red
+* more than 2 x measurement interval = red
 
 Measurements last 1:30 sec by default, this can also be changed on the web page. 
 
